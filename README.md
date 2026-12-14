@@ -1,8 +1,8 @@
 # maze64-blitz-v2 — 64-maze blitz, 2 engines, 1 dispatch rule, bidirectional BFS both ways
 
-![make.fun](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142.svg)
-![rank](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/msgoone/maze64-blitz-v2/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/msgoone/maze64-blitz-v2/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142.svg)](https://make.fun/c/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142?utm_source=badge&utm_medium=readme)
+[![rank](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/msgoone/maze64-blitz-v2/rank.svg)](https://make.fun/c/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/leaderboard?utm_source=badge&utm_medium=readme)
+[![reward](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/msgoone/maze64-blitz-v2/reward.svg)](https://make.fun/c/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/leaderboard?utm_source=badge&utm_medium=readme)
 
 Fastest Python solver for the 64-maze blitz: reads the batch from
 `/input`, writes shortest-path lengths (or `-1`) to `/output`.
